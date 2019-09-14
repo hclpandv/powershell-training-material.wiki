@@ -4,9 +4,37 @@
 
 ## WMI
 
-• Understanding WMI  
-• WMI Classes  
-• CIM Vs WMI  
-• Get-WmiObjectVs Get-CIMInstance  
-• Understanding the extended properties and methods of a WMI Class  
-• Scripting with WMI 
+- 1 [Understanding WMI](#overview)  
+- 2 [WMI Classes](#wmi-classes)
+- 3 [CIM Vs WMI](#cim-vs-wmi)  
+- 4 [Get-WmiObject Vs Get-CIMInstance](#cim-vs-wmi)  
+- 5 [Understanding the extended properties and methods of a WMI Class](#extended-props)  
+- 6 [Scripting with WMI](#scripting) 
+
+
+<a name="overview" />
+
+## 1. Overview
+
+> Windows Managment Instrumentation - a runtime database to give you access to system's deep data 
+
+```powershell
+# WMI
+Get-WmiObject
+Get-CIMInstance
+```
+[Back to top](#top)
+
+
+<a name="wmi-classes" />
+
+## 2. WMI Classes
+
+> Windows Managment Instrumentation - a runtime database to give you access to system's deep data 
+
+```powershell
+# WMI
+Get-WmiObject
+Get-CIMInstance
+```
+[Back to top](#top)
