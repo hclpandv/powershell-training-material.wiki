@@ -16,7 +16,6 @@
   - 4.1 [Throw and Trap Statements](#throw-trap)
   - 4.2 [Try Catch Finally statement ](#try-catch)
 
-
 <a name="overview" />
 
 ## 1. Overview

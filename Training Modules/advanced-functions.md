@@ -4,10 +4,9 @@
 
 # advanced-functions
 
-• Converting a Simple Function into an Advanced Function  
-• Creating a Script Module  
-• Defining Parameter Attributes and Input Validation  
-• Writing Functions that use Multiple Objects  
-• Writing Functions that Accept Pipeline Input  
-• Documenting Functions by using Content-Based Help  
-• Supporting -Whatif and –Confirm  
+1. [Converting a Simple Function into an Advanced Function](#convert)  
+2. [Defining Parameter Attributes and Input Validation](#param-valdation)  
+3. [Writing Functions that use Multiple Objects](#multi-objects)  
+4. [Writing Functions that Accept Pipeline Input](#pipeline)  
+5. [Documenting Functions by using Content-Based Help](#help)  
+6. [Supporting -Whatif and –Confirm](#safety-params)  
