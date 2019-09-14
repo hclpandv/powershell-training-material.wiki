@@ -1,5 +1,5 @@
 - [[Home]]
-- [Lab requirements](lab-requiremnts)  
+- [[Lab requirements|lab-requirements]]  
 - [[Learning Modules|learning-modules]] 
 - [Lab Manual](lab-manual)  
 
