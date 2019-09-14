@@ -4,8 +4,8 @@
 
 ## Contents
 
-- 1 [PowerShell basics quick overview](basics-recap)
-- 2 [Introduction to Scripting: Keywords and Statements with Real Time Tasks](keywords-statements)
+1. [PowerShell basics quick overview](basics-recap)
+2. [Introduction to Scripting: Keywords and Statements with Real Time Tasks](keywords-statements)
   - 2.1 [If, Elseif, Else statement](#importing)
   - 2.2 [For Statement](#for-statement)
   - 2.3 [Switch Statements](#switch-statement)
@@ -15,32 +15,13 @@
   - 2.7 [Break and Continue statements](#create-tracker)
   - 2.6 [Throw and Trap Statements](#create-tracker)
   
-- 3 [Adding extra data: the Subject class](#add-data)
+3. [Adding extra data: the Subject class](#add-data)
   - 3.2 [`setUserId`](#set-user-id)
   - 3.3 [`setScreenResolution`](#set-screen-resolution)
   - 3.4 [`setViewport`](#set-viewport-dimensions)
   - 3.5 [`setColorDepth`](#set-color-depth)
   - 3.6 [`setTimezone`](#set-timezone)
   - 3.7 [`setLanguage`](#set-lang)
-- 4 [Tracking specific events](#events)
-  - 4.1 [Common](#common)
-    - 4.1.1 [Custom contexts](#custom-contexts)
-    - 4.1.2 [Optional timestamp argument](#tstamp-arg)
-    - 4.1.3 [Tracker method return values](#return-values)
-  - 4.2 [`trackPageView()`](#page-view)
-  - 4.3 [`trackScreenView()`](#screen-view)
-  - 4.4 [`trackEcommerceTransaction()`](#ecommerce-transaction)
-    - 4.4.1 [`TransactionItem`](#ecommerce-transactionitem)
-  - 4.5 [`trackStructuredEvent()`](#struct-event)
-  - 4.6 [`trackUnstructuredEvent()`](#unstruct-event)
-- 5 [Sending event: `Emitter`](#emitters)
-  - 5.1 [Using a buffer](#buffer)
-  - 5.2 [Choosing the HTTP method](#http-method)
-  - 5.3 [Method of sending HTTP requests](#http-request)
-  - 5.4 [Emitter callback](#http-callback)
-- 6 [Payload](#payload)
-  - 6.1 [Tracker Payload](#tracker-payload)
-  - 6.2 [Schema Payload](#schema-payload)
 
 <a name="overview" />
 
