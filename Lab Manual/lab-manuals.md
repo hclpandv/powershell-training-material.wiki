@@ -3,10 +3,10 @@
 <a name="top" />
 
 #### Day 1  
-- [Lab-01 basic commands](#basics-recap)
-- [Lab-02 Conditions and Loops](#keywords-statements)
+- [Lab-01 | basic commands](#basics-recap)
+- [Lab-02 | Conditions and Loops](#keywords-statements)
 #### Day 2  
-- [Lab-03 Interaction with WMI](#WMI)
+- [Lab-03 | Interaction with WMI](#WMI)
 - [Lab-04 Modular Scripting (Basic functions)](#functions)
 #### Day 3  
 - [Lab-05 Modular Scripting (Advance functions, Modules, Classes)](#advanced-functions)
