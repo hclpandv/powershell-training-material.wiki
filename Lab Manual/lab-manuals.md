@@ -3,20 +3,20 @@
 <a name="top" />
 
 #### Day 1  
-- [Lab-01](#basics-recap)
-- [Lab-02](#keywords-statements)
+- [Lab-01 basic commands](#basics-recap)
+- [Lab-02 Conditions and Loops](#keywords-statements)
 #### Day 2  
-- [Lab-03](#WMI)
-- [Lab-04](#functions)
+- [Lab-03 Interaction with WMI](#WMI)
+- [Lab-04 Modular Scripting (Basic functions)](#functions)
 #### Day 3  
-- [Lab-05](#advanced-functions)
-- [Lab-06](#controller-scripts)
+- [Lab-05 Modular Scripting (Advance functions, Modules, Classes)](#advanced-functions)
+- [Lab-06 Design of a script](#controller-scripts)
 #### Day 4  
-- [Lab-07](#error-handling)
-- [Lab-08](#workflow)
+- [Lab-07 Errors, Exception Handling](#error-handling)
+- [Lab-08 Workflows](#workflow)
 #### Day 5  
-- [Lab-09](#DSC)
-- [Lab-10](#windows-forms)  
+- [Lab-09 DSC](#DSC)
+- [Lab-10 Design User Interface](#windows-forms)  
 
 <a name="basics-recap" />
 
