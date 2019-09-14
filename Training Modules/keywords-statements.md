@@ -21,20 +21,30 @@
 
 ## 1. Overview
 
+> Cmd-Lets as we know it, eats and spits objects 
+
 ```powershell
- # will add more contents
-
- # Enjoy !!!
-
+# Basic Input / Output
+Read-Host "Please enter your Name !!"
+# Lets grab the entered value
+$Name = Read-Host "Please Enter your name"
+Write-Host "The Name entered is $Name"
 ```
-
 [Back to top](#top)
-
-
 
 <a name="conditions" />
 
 ## 2. Conditions 
+
+> Selecting Code with Conditions: a selected piece of code executed Only and only when the condition is met.. Otherwise skip that code...
+
+```powershell
+# what could be the simplest possible condition ?
+if(1){
+   write-host "Condition is met!!"
+}
+
+``` 
 
 [Back to top](#top)
 
