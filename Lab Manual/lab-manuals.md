@@ -35,12 +35,7 @@
 
 #### Lab-02 - Exercise  
 
-* * Write a script to input name and output `Number of chars` a name contain
-
 * Write a script to input name and output `Number of chars` a name contain
-* Write a script to convert any char to its ascii value
-* Write a script to fetch Last modified time of a given file
-* etc..
 
 <More to add and include during session based on flow and requirements>  
 
