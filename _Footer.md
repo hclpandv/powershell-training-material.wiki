@@ -1,3 +1,3 @@
 [[Home]] *|* [[Lab requirements|lab-requirements]] *|*
-[[Lab manual|lab-manuals]] *|*
+[[Modules|training-modules]] *|*
 [[Lab manual|lab-manuals]]
