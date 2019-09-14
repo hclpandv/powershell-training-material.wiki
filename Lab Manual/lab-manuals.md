@@ -58,3 +58,79 @@
 
 
 [Back to top](#top)
+
+<a name="functions" />
+
+#### Lab-04 - Exercise  
+
+* Write a function to calculate areas of square, traiange, circle
+* write a function named `Get-HostEntries` to show all data in local hosts file
+* Write a function Install an MSI file  
+* MORE TO ADD...
+
+
+[Back to top](#top)
+
+<a name="advanced-functions" />
+
+#### Lab-05 - Exercise  
+
+* Convert circle area function into advanced user defined cmd-Let
+* Write a custom cmd-Let to extract any table from an MSI database
+* Create a scripted `Demo Areas` module adding all araes functions to it
+* More to ADD..
+
+[Back to top](#top)
+
+<a name="controller-scripts" />
+
+#### Lab-06 - Exercise  
+
+* Develop PowerShell solution to validate whether a server is complient with given security parameters
+* Develop PowerShell solution to Install and Configure an IIS server with a given source of application
+* More to ADD..
+
+[Back to top](#top)
+
+<a name="error-handling" />
+
+#### Lab-07 - Exercise  
+
+* Create a script to copy and install files from a source zip file (more instructions with trainer)
+* Develop PowerShell solution to Install and Configure an IIS server with a given source of application(Use with Error handling)
+* More to ADD..
+
+[Back to top](#top)
+
+
+<a name="workflow" />
+
+#### Lab-08 - Exercise  
+
+* Create a workflow to install, configure, restart and perform post boot tasks on a server
+* More to ADD..
+
+[Back to top](#top)
+
+<a name="DSC" />
+
+#### Lab-09 - Exercise  
+
+* Ceate a DSC configuration so that C:\UnknownDir does not exist on nodes
+* Create a DSC configuration for a sample application IIS setup.
+* More to ADD..
+
+[Back to top](#top)
+
+
+<a name="windows-forms" />
+
+#### Lab-10 - Exercise  
+
+* Ceate a GUI based tool to calculate various checksome of any file (as shown below)
+
+![image](https://user-images.githubusercontent.com/13016162/64912338-5f209280-d74b-11e9-8903-7624cbff0a45.png)
+
+* More to ADD..
+
+[Back to top](#top)
