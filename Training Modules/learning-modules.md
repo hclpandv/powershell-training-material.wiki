@@ -6,13 +6,9 @@
 
 1. [PowerShell basics quick overview](basics-recap)
 2. [Introduction to Scripting: Keywords and Statements with Real Time Tasks](keywords-statements)
-3. [Adding extra data: the Subject class](#add-data)
-  - 3.2 [`setUserId`](#set-user-id)
-  - 3.3 [`setScreenResolution`](#set-screen-resolution)
-  - 3.4 [`setViewport`](#set-viewport-dimensions)
-  - 3.5 [`setColorDepth`](#set-color-depth)
-  - 3.6 [`setTimezone`](#set-timezone)
-  - 3.7 [`setLanguage`](#set-lang)
+3. [WMI (Windows Management Instrumentation)](WMI)
+4. [Functions and Parameters](functions.md)
+
 
 <a name="overview" />
 
