@@ -6,15 +6,6 @@
 
 1. [PowerShell basics quick overview](basics-recap)
 2. [Introduction to Scripting: Keywords and Statements with Real Time Tasks](keywords-statements)
-  - 2.1 [If, Elseif, Else statement](#importing)
-  - 2.2 [For Statement](#for-statement)
-  - 2.3 [Switch Statements](#switch-statement)
-  - 2.4 [ForEach statements](#for-each)
-  - 2.5 [While Statements](#create-tracker)
-  - 2.6 [Try Catch Finally statement ](#create-tracker)
-  - 2.7 [Break and Continue statements](#create-tracker)
-  - 2.6 [Throw and Trap Statements](#create-tracker)
-  
 3. [Adding extra data: the Subject class](#add-data)
   - 3.2 [`setUserId`](#set-user-id)
   - 3.3 [`setScreenResolution`](#set-screen-resolution)
