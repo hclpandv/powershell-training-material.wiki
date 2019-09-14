@@ -1,13 +1,13 @@
 [**HOME**](Home) > **Learning Modules** 
 
-- [Lab-01](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-01)
-- [Lab-02](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-02)
-- [Lab-03](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-03)
-- [Lab-04](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-04)
-- [Lab-05](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-05)
-- [Lab-06](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-06)
-- [Lab-07](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-07)
-- [Lab-08](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-08)
-- [Lab-09](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-09)
-- [Lab-10](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-10)  
+- [PowerShell basics quick overview](basics-recap)
+- [Introduction to Scripting: Keywords and Statements](keywords-statements)
+- [Interacting with WMI (Windows Management Instrumentation)](WMI)
+- [Functions and Parameters](functions)
+- [Advanced Functions in Powershell](advanced-functions)
+- [Controller Scripts](controller-scripts)
+- [Error Handling](error-handling)
+- [PowerShell Workflow](workflow)
+- [Understanding Desired State Configuration](DSC)
+- [Windows Form Assembly](windows-forms)  
 
