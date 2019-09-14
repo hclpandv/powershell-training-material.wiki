@@ -1,4 +1,3 @@
-[[Home|Advanced Session on PowerShell Scripting]] *|* [[About|Snowplow-overview]] *|*
-[[Lab Manual|ps-training-lab-manual]] *|*
-[[Setup Guide|Setting-up-Snowplow]] *|*
-[[Technical Docs|Snowplow-technical-documentation]]
+[[Home|Advanced Session on PowerShell Scripting]] *|* [[Lab requirements|Snowplow-overview]] *|*
+[[Training Modules|ps-training-modules]] *|*
+[[Lab manual|ps-training-lab-manual]] *|*
