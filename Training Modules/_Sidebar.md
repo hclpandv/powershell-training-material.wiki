@@ -1,13 +1,13 @@
-[**HOME**](Home) > **Training Modules** 
+[**HOME**](Home) > **Learning Modules** 
 
-**Introduction**  
-- [Snowplow overview](Snowplow-overview)  
-- [[Technical architecture|Technical-architecture]]  
-- [[Developer FAQ]]  
-- [Roadmap](Product-roadmap)  
-
-**Thanks**
-- Sponsors  
-- [Software and services](Software-and-services-thanks)
-- [Contributors](Our-contributors)  
+- [PowerShell basics quick overview](basics-recap)
+- [Introduction to Scripting: Keywords and Statements](keywords-statements)
+- [Interacting with WMI (Windows Management Instrumentation)](WMI)
+- [Functions and Parameters](functions)
+- [Advanced Functions in Powershell](advanced-functions)
+- [Controller Scripts](controller-scripts)
+- [Error Handling](error-handling)
+- [PowerShell Workflow](workflow)
+- [Understanding Desired State Configuration](DSC)
+- [Windows Form Assembly](windows-forms)  
 
