@@ -1,5 +1,5 @@
 <a name="top" />
-## Lab Manual  
+# Lab Manual
 
 #### Day 1  
 - [Lab-01](#basics-recap)
