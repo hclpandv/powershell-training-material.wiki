@@ -25,6 +25,7 @@
 * Write a script to input name and output `Number of chars` a name contains
 * Write a script to convert any char to its ascii value
 * Write a script to fetch Last modified time of a given file
+* List of all kb patches applied to the system
 * Fetch last 100 events logged in system events in last 24 Hours
 * Write an event in system event log
 * etc.. (MORE SCRIPTS to add and include during session based on flow and requirement)  
