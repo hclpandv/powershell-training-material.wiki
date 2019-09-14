@@ -6,7 +6,7 @@
 2. [Introduction to Scripting: Keywords and Statements](keywords-statements)
 3. [Interacting with WMI (Windows Management Instrumentation)](WMI)
 4. [Functions and Parameters](functions)
-5. [Advanced Functions in Powershell:](advanced-functions)
+5. [Advanced Functions in Powershell](advanced-functions)
 6. [Controller Scripts](controller-scripts)
 7. [Error Handling](error-handling)
 8. [PowerShell Workflow](workflow)
