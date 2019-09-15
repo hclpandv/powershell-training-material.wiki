@@ -13,5 +13,7 @@
 9. [Package Management on Windows - chocolatey](chocolatey)
 10. [PowerShell Workflow](workflow)
 11. [Understanding Desired State Configuration](DSC)
-12. [Windows Form Assembly](windows-forms)  
+12. [Interfacing Web based systems](WEB)
+13. [Windows Form Assembly](windows-forms)
+14. [Infrastructure Automation: Modern Practices](devops)  
 

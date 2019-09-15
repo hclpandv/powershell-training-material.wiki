@@ -11,5 +11,7 @@
 - [Lab-07](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-07)
 - [Lab-08](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-08)
 - [Lab-09](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-09)
-- [Lab-10](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-10)  
+- [Lab-10](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-10) 
+- [Lab-11](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-11)
+- [Lab-12](https://github.com/hclpandv/powershell-training-material/tree/master/_Labs/Lab-12)  
 
