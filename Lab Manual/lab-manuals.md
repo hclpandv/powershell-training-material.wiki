@@ -6,7 +6,7 @@
 - [Lab-01 | Cmd-Lets, Data Streams, Strings, Arrays](#basics-recap)
 - [Lab-02 | Conditions and Loops](#keywords-statements)
 #### Day 2  
-- [Lab-03 | Interaction with WMI](#WMI)
+- [Lab-03 | Interaction with WMI, ADSI and COM Objects](#WMI)
 - [Lab-04 | Modular Scripting (Basic functions)](#functions)
 - [Lab-05 | Modular Scripting (Advance functions, Modules, Classes)](#advanced-functions)
 #### Day 3  
