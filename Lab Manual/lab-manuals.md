@@ -3,20 +3,22 @@
 <a name="top" />
 
 #### Day 1  
-- [Lab-01 | basic commands](#basics-recap)
+- [Lab-01 | Cmd-Lets, Data Streams, Strings, Arrays](#basics-recap)
 - [Lab-02 | Conditions and Loops](#keywords-statements)
 #### Day 2  
 - [Lab-03 | Interaction with WMI](#WMI)
 - [Lab-04 | Modular Scripting (Basic functions)](#functions)
-#### Day 3  
 - [Lab-05 | Modular Scripting (Advance functions, Modules, Classes)](#advanced-functions)
+#### Day 3  
 - [Lab-06 | Design of a script](#controller-scripts)
-#### Day 4  
 - [Lab-07 | Errors, Exception Handling](#error-handling)
+#### Day 4  
 - [Lab-08 | Workflows](#workflow)
-#### Day 5  
 - [Lab-09 | DSC](#DSC)
-- [Lab-10 | Design User Interface](#windows-forms)  
+- [Lab-10 | WEB Interfaces and REST API's](#web-api)
+#### Day 5  
+- [Lab-11 | Design User Interface](#windows-forms) 
+- [Lab-12 | Orchestration and provisioning](#orchestration) 
 
 <a name="basics-recap" />
 
@@ -122,15 +124,33 @@
 
 [Back to top](#top)
 
+<a name="web-api" />
+
+#### Lab-10 - Exercise  
+
+* Write a script to fetch currrent temprature of any given city 
+* More to ADD..
+
+[Back to top](#top)
+
 
 <a name="windows-forms" />
 
-#### Lab-10 - Exercise  
+#### Lab-11 - Exercise  
 
 * Ceate a GUI based tool to calculate various checksome of any file (as shown below)
 
 ![image](https://user-images.githubusercontent.com/13016162/64912338-5f209280-d74b-11e9-8903-7624cbff0a45.png)
 
+* More to ADD..
+
+[Back to top](#top)
+
+<a name="orchestration" />
+
+#### Lab-12 - Exercise  
+
+* Develop a powershell solution to setup an instance of a VM with supplied parameters. 
 * More to ADD..
 
 [Back to top](#top)
