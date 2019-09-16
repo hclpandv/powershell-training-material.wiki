@@ -116,9 +116,22 @@ $my_string + $my_string
 # Repitition
 $my_string * 3
 
-# spliting
+# Spliting
 $my_string.split("/")
 $my_string.split(".")
+
+# Trimming
+$my_string.Trim("ial")
+
+# Case Inversion
+$my_string.ToUpper()
+
+# Replace
+$usernames = "CN=juser,CN=jdoe,CN=jsmith,CN=bwhite,CN=sjones"
+$usernames = $usernames.replace("CN=","")
+
+# Substring
+$my_string.substring("0", "4")
 ```
 
 [Back to top](#top)
