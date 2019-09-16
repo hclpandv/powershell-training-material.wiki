@@ -58,21 +58,18 @@ $date.addyears("5")
 # Create an Array
 $myArray = "Example 1", "Example 2", "Example 3", "Example 4", "Example 5"
 $myArray[0]
-
 $myArray = ("Example 1","Red"), ("Example 2","Orange"), ("Example 3", "Yellow"), ("Example 4", "Green"), ("Example 5", "Blue")
 $myArray[0][0]
 $myArray[4][1]
-
 # Update a value
 $myArray = ("John","Doe"), ("Jane","Smith")
 $myArray
 $myArray[1][1] = "Doe"
 $myArray
-
 # Append data
 $myArray += ("Sam","Smith")
 
-#  Create a Hash Table
+# Create a Hash Table
 $users = @{"john.doe" = "jdoe"; "jane.doe" = "jdoe1"}
 # Access it by key | Not by Index
 $users["john.doe"]
@@ -82,5 +79,15 @@ $users.add("John.Smith", "jsmith")
 $users["jane.doe"] = "jadoe"
 # Remove A Hash Value
 $users.remove("Jane.Doe")
+
+# Use case
+$environments = @{
+    Prod = 'SrvProd05'
+    QA   = 'SrvQA02'
+    Dev  = 'SrvDev12'
+}
+
+$server = $environments[$env]
+
 ```
 [Back to top](#top)
