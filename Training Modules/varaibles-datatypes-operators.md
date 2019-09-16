@@ -80,13 +80,17 @@ $users["jane.doe"] = "jadoe"
 $users.remove("Jane.Doe")
 
 # Use case
-$environments = @{
-    Prod = 'SrvProd05'
-    QA   = 'SrvQA02'
-    Dev  = 'SrvDev12'
-}
+$MyVmConfig = @{
+                HostName = "vm00002314"
+                PvtIp   = "10.48.3.12" 
+                Domain   =  "vikiscripts.github.io"
+                NetworkConfig = @{
+                                     MgmtIp = "192.169.3.12"
+                                     vnet    = "vnet1"
+                                     nic     =  2
+                                  }
+                }
 
-$server = $environments[$env]
-
+$MyVmConfig['NetworkConfig']['MgmtIp']
 ```
 [Back to top](#top)
