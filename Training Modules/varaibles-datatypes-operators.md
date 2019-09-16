@@ -141,6 +141,11 @@ $my_string.substring("0", "4")
 Assignment ` = `, and few more, which are important and needs separate discussion
 
 ```powershell
+-eq  -lt  -Match    -in
+-ne  -le  -Contains
+-gt  -like
+-ge  -NotLike
+      
 # Replace  
 "This is PowerShell." –replace "Power","a Turtle"
 
