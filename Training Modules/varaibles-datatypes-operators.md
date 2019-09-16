@@ -56,10 +56,7 @@ $date.addyears("5")
 # Create an Array
 #----------- Arrays
 $my_server_list = "vm00001234", "vm00002534", "vm00004567", "vm00006969"
-
-foreach($item in $my_server_list){
-  write-host "Server Name: $item"
-}
+$my_server_list | ForEach-Object {"Server Name: $_"}
 $my_server_list.Count
 # Append
 $my_server_list += "vm00007878"
