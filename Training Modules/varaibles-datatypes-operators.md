@@ -94,7 +94,7 @@ $MyVmConfig['NetworkConfig']['MgmtIp']
 
 <a name="string-manipulations" />
 
-## 1. String Manipulations
+## 3. String Manipulations
 
 ```powershell
 $my_string = "https://vikiscripts.github.io/pythontutorial"
@@ -133,3 +133,25 @@ $my_string.substring("0", "4")
 
 [Back to top](#top)
 
+<a name="operators" />
+
+## 1. Operators
+
+> Mathematical operators `+ - * %`  
+Boolean `(Get-help About_logical_operators).split("`n")[21..47]`  
+Assignment ` = `  
+.... and few more, which are important and needs separate discussion
+
+```powershell
+# Match [cmatch is case sensitive]
+"This Matches Any Character" –cmatch "."
+# Match any character in string that is $null
+"" –cmatch "."
+"This Matches Just The Period." –cmatch "\."
+"This Matches Nothing" –cmatch "\."
+
+# Replace  
+"This is PowerShell." –replace "Power","a Turtle"
+```
+
+[Back to top](#top)
