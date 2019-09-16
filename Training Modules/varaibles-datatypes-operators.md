@@ -137,10 +137,8 @@ $my_string.substring("0", "4")
 
 ## 1. Operators
 
-> Mathematical operators `+ - * %`  
-Boolean `(Get-help About_logical_operators).split("`n")[21..47]`  
-Assignment ` = `  
-.... and few more, which are important and needs separate discussion
+> Mathematical operators `+ - * %` Boolean ```(Get-help About_logical_operators).split("`n")[21..47]```  
+Assignment ` = `, and few more, which are important and needs separate discussion
 
 ```powershell
 # Match [cmatch is case sensitive]
