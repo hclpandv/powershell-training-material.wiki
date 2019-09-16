@@ -1,6 +1,7 @@
 [**HOME**](Home) > **Learning Modules** 
 
 - [PowerShell basics quick overview](basics-recap)
+- [Variables, data types, operators](varaibles-datatypes-operators)
 - [Introduction to Scripting: Keywords and Statements](keywords-statements)
 - [Interacting with WMI (Windows Management Instrumentation)](WMI)
 - [Functions and Parameters](functions)
