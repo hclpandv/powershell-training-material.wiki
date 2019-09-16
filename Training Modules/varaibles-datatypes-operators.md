@@ -141,15 +141,25 @@ $my_string.substring("0", "4")
 Assignment ` = `, and few more, which are important and needs separate discussion
 
 ```powershell
+# Replace  
+"This is PowerShell." –replace "Power","a Turtle"
+
 # Match [cmatch is case sensitive]
 "This Matches Any Character" –cmatch "."
 # Match any character in string that is $null
 "" –cmatch "."
 "This Matches Just The Period." –cmatch "\."
 "This Matches Nothing" –cmatch "\."
+# Match Uppercase O OR Lowercase u
+"Domain\User23" –cmatch "(O|u)"
+# Match Lowercase a-u or Uppercase A-U or numbers 2-3
+"Domain\User23" –cmatch "[a-uA-U2-3]"
 
-# Replace  
-"This is PowerShell." –replace "Power","a Turtle"
+# Validate MAC address
+"00:a0:f8:12:34:56" -match "^([0-9a-f]{2}:){5}[0-9a-f]{2}$"
+# Example On How to Validate a UNC Path
+"\\servername\Public\" -match "^\\{2}\w+\\{1}\w+"
+
 ```
 
 [Back to top](#top)
