@@ -22,8 +22,6 @@
 # Variable stores data 
 $myString = "My String Has Multiple Words"
 $myNumber = 1
-echo $myString 
-echo $myNumber
 
 $a = "1"
 $b = "2"
@@ -56,20 +54,21 @@ $date.addyears("5")
 [hashtable]$source
 
 # Create an Array
-$myArray = "Example 1", "Example 2", "Example 3", "Example 4", "Example 5"
-$myArray[0]
-$myArray = ("Example 1","Red"), ("Example 2","Orange"), ("Example 3", "Yellow"), ("Example 4", "Green"), ("Example 5", "Blue")
-$myArray[0][0]
-$myArray[4][1]
-# Update a value
-$myArray = ("John","Doe"), ("Jane","Smith")
-$myArray
-$myArray[1][1] = "Doe"
-$myArray
-# Append data
-$myArray += ("Sam","Smith")
+#----------- Arrays
+$my_server_list = "vm00001234", "vm00002534", "vm00004567", "vm00006969"
 
-# Create a Hash Table
+foreach($item in $my_server_list){
+  write-host "Server Name: $item"
+}
+$my_server_list.Count
+# Append
+$my_server_list += "vm00007878"
+$my_server_list
+# Multi Dimentional
+$my_stack_list = ("Web","vm00001234"), ("App","vm00002534"), ("DB","vm00004567")
+$my_stack_list[1][1]
+
+#----------- Hash Table
 $users = @{"john.doe" = "jdoe"; "jane.doe" = "jdoe1"}
 # Access it by key | Not by Index
 $users["john.doe"]
