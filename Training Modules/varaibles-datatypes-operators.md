@@ -94,3 +94,32 @@ $MyVmConfig = @{
 $MyVmConfig['NetworkConfig']['MgmtIp']
 ```
 [Back to top](#top)
+
+<a name="string-manipulations" />
+
+## 1. String Manipulations
+
+```powershell
+$my_string = "https://vikiscripts.github.io/pythontutorial"
+
+# Length
+$my_string.Length
+
+# Slicing
+$my_string[5]
+$my_string[0..4]
+$my_string[0..-3]
+
+# Concatination
+$my_string + $my_string
+
+# Repitition
+$my_string * 3
+
+# spliting
+$my_string.split("/")
+$my_string.split(".")
+```
+
+[Back to top](#top)
+
