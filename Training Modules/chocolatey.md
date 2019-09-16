@@ -11,5 +11,6 @@
   - 2.3 [App-V](#App-V)
   - 2.4 [appx](#appx)
 - 3 [Package Management with Powershell](#pkg-mgmt)
-- 4 [chololatey](#chocolatey)
-- 5 [Box](#box)
+- 4 [Open source solutions]
+  - 4.1 [chocolatey](#chocolatey)
+  - 4.2 [boxstarter](#box)
