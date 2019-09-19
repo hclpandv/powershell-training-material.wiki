@@ -8,8 +8,8 @@ We are maintaining this wiki to document course content along with Lab manual wh
 
 *Pre-Requisite for attending this Training:*
 	
->* Candidate must have the basic Knowledge about the Windows Administration and Powershell.  	
- * Candidate should have the capability to write a Single Liner Powershell commands with clear understanding of every cmdlets	and Operators used.  
- * Candidate should have the basic knowledge about the Formatting, Input, Output	statements, Variables, usage of Help for better understanding the below topics.  
+>Candidate must have the basic Knowledge about the Windows Administration and Powershell.  	
+Candidate should have the capability to write a Single Liner Powershell commands with clear understanding of every cmdlets	and Operators used.  
+Candidate should have the basic knowledge about the Formatting, Input, Output	statements, Variables, usage of Help for better understanding the below topics.  
 
 Contact for trainings : vikiscripts@gmail.com 
